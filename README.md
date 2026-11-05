@@ -18,6 +18,10 @@ A package manager for Obsidian vault templates. `shardmind install github:brefer
 
 A live diff monitor for the terminal pane next to your coding agent. Being a monitor rather than a review tool sets the whole design: it has to stay correct with no input and stay cheap for days, so the latency budget is a frame instead of seconds. Event-driven watch rather than polling, `gix` for the diff (checked against `git diff` as an oracle), performance budgets gated in CI on three platforms. Rust, ratatui, syntect. Building it in public.
 
+**🧰 [xcrew](https://github.com/breferrari/xcrew)**
+
+Xcode's three MCP servers (Apple's Xcode MCP, MobileBuildMCP, and Sosumi for the docs) working as one crew inside Claude Code. The servers build and test; xcrew is everything around a result. A failed run reaches the agent as its failures, where each one is, and the next step, read from the result bundle instead of the raw build output. A ledger follows which tests went red and back to green on the branch, `affected` names the tests a change can break, and `look` shows a failed UI test's last steps and its screen. A Swift CLI plus a Claude Code mod, tested against a public test bed of captured Xcode results.
+
 ### 🧪 How I work
 
 Generated code is good at looking right. Most of what I build is the environment that makes looking right insufficient.
