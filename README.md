@@ -24,7 +24,7 @@ A package manager for Obsidian vault templates. It tracks which files you touche
 
 **🖼️ [mindframe](https://github.com/breferrari/mindframe)**
 
-The agent layer for Obsidian vaults that work with Claude Code: hook scripts, a mod and an MCP server, built as a small core that each vault extends without editing it. The core owns what an extension must not get wrong: ordering, the session-start byte budget, and failure isolation. It generalizes the machinery obsidian-mind ships today. In progress: the extension API is being proven inside wiki-mind first.
+The agent layer for Obsidian vaults that work with Claude Code: hook scripts, a mod and an MCP server, built as a small core that each vault extends without editing it. The core owns what an extension must not get wrong: ordering, the session-start byte budget, and failure isolation. It generalizes the machinery obsidian-mind ships today. In progress: the extension API is being proven inside [wiki-mind](https://github.com/breferrari/wiki-mind) first.
 
 ### 🥽 Built with agents
 
