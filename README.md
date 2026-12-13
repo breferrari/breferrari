@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Brenno
 
-I build tooling for AI coding agents, and I build with them. Everything below was written with agents and held to the checks in the last section.
+I build tooling for AI coding agents, and I build with them.
 
 I'm a Senior iOS Engineer at [Trade Republic](https://traderepublic.com) in Berlin. Over a decade in mobile, most of it on Apple platforms: Swift and Objective-C across iOS and macOS, and before this the Apple low-level team at NordVPN.
 
@@ -28,7 +28,7 @@ The agent layer for Obsidian vaults that work with Claude Code: hook scripts, a 
 
 ### 🥽 Built with agents
 
-Two tools for the Steam Frame. Both written with AI from inside the headset: SteamOS desktop mode on ARM Linux, keyboard in my lap. Both started as my own problem.
+Two tools for the Steam Frame. I built both with AI from inside the headset: SteamOS desktop mode on ARM Linux, keyboard in my lap. Both started as my own problem.
 
 **🎮 [frame-webapps](https://github.com/breferrari/frame-webapps)**
 
@@ -40,7 +40,7 @@ A pixel refresher and image-retention test for VR headsets. I left my Frame's di
 
 ### 🧪 How I work
 
-Generated code is good at looking right.
+Generated code is good at looking right. Deciding what right means, and proving it, is my part of the work.
 
 - **An environment, not a chat.** The agent works inside something that re-grounds it every session: [lifecycle hooks](https://github.com/breferrari/obsidian-mind/tree/main/.claude), a vault it reads and writes, and a manual it reloads on every start. Each session ends by asking what rule would have prevented its mistakes, and that rule goes into the config.
 - **Spec first.** Architecture, error cases and acceptance criteria land in a [spec](https://github.com/breferrari/vigia/blob/main/SPEC.md) before the agent implements anything. When something turns out ambiguous, the fix goes into the spec first.
