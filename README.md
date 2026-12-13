@@ -10,13 +10,13 @@ I'm a Senior iOS Engineer at [Trade Republic](https://traderepublic.com) in Berl
 
 An Obsidian vault that gives coding agents memory that survives between sessions. It started with a small problem: at review time I could never remember what I'd shipped. Hooks own the environment and the agent owns the content, and the vault runs as an MCP server, so a session in any other repo can search it and record back. Works with Claude Code, Codex CLI and Gemini CLI.
 
-**🧰 [xcrew](https://github.com/breferrari/xcrew)**
-
-Xcode's three MCP servers (Apple's Xcode MCP, MobileBuildMCP and Sosumi for the docs) working as one crew inside Claude Code. On their own they overlap, misroute and bury the agent in output. With xcrew, a failing 961-test run reaches the agent as about 1,000 characters, each failure with its file and line, where the raw result was about 80,000. A Swift CLI plus a Claude Code plugin.
-
 **👁️ [vigia](https://github.com/breferrari/vigia)**
 
 A live diff monitor for the terminal pane beside your coding agent. It's a monitor, not a review tool: correct with no input from you, and cheap enough to leave open for a week. Click a line, type one sentence, and it goes to the agent that wrote that line. Under 50 ms to first paint and zero wakeups while idle, each with a test that fails the build. Pure Rust.
+
+**🧰 [xcrew](https://github.com/breferrari/xcrew)**
+
+Xcode's three MCP servers (Apple's Xcode MCP, MobileBuildMCP and Sosumi for the docs) working as one crew inside Claude Code. On their own they overlap, misroute and bury the agent in output. With xcrew, a failing 961-test run reaches the agent as about 1,000 characters, each failure with its file and line, where the raw result was about 80,000. A Swift CLI plus a Claude Code plugin.
 
 **📦 [shardmind](https://github.com/breferrari/shardmind)**
 
