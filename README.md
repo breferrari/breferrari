@@ -26,6 +26,10 @@ A package manager for Obsidian vault templates. It tracks which files you touche
 
 The agent layer for Obsidian vaults that work with Claude Code: hook scripts, a mod and an MCP server, built as a small core that each vault extends without editing it. The core owns what an extension must not get wrong: ordering, the session-start byte budget, and failure isolation. It generalizes the machinery obsidian-mind ships today. In progress: the extension API is being proven inside [wiki-mind](https://github.com/breferrari/wiki-mind) first.
 
+**🖋️ [inkslate](https://github.com/breferrari/inkslate)**
+
+An e-ink reader on the desk that agents can draw on. Any reader running [CrossPoint](https://github.com/crosspoint-reader/crosspoint-reader) becomes a glanceable dock: widgets, generative art, and a feed of what the agents are doing. The reader stays a thin client. A host renders and dithers each frame for that exact panel, and a CLI and an MCP server drive it over Tailscale. The first two phases need no firmware fork: the reader pulls its latest frame when it sleeps, from any Wi-Fi that lets HTTPS out. In progress: the spec and an e-ink simulator are up, and the host renderer is next.
+
 ### 🥽 Built with agents
 
 Two tools for the Steam Frame. I built both with AI from inside the headset: SteamOS desktop mode on ARM Linux, keyboard in my lap. Both started as my own problem.
