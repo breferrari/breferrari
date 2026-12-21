@@ -28,7 +28,7 @@ The agent layer for Obsidian vaults that work with Claude Code: hook scripts, a 
 
 **🖋️ [inkslate](https://github.com/breferrari/inkslate)**
 
-An e-ink reader on the desk that agents can draw on. Any reader running [CrossPoint](https://github.com/crosspoint-reader/crosspoint-reader) becomes a glanceable dock: widgets, generative art, and a feed of what the agents are doing. The reader stays a thin client. A host renders and dithers each frame for that exact panel, and a CLI and an MCP server drive it over Tailscale. The first two phases need no firmware fork: the reader pulls its latest frame when it sleeps, from any Wi-Fi that lets HTTPS out. In progress: the spec and an e-ink simulator are up, and the host renderer is next.
+An e-ink reader on the desk that agents can draw on. Any reader running [CrossPoint](https://github.com/crosspoint-reader/crosspoint-reader) becomes a glanceable dock: widgets, generative art, and a feed of what the agents are doing. The reader stays a thin client. A host renders and dithers each frame for that exact panel, and a CLI and an MCP server drive it over Tailscale. The first two phases need no firmware fork: the reader pulls its latest frame when it sleeps, from any Wi-Fi that lets HTTPS out. In progress: the hardware checks passed on an X4 Pro, and the host now renders its first frame onto a real reader. The frame server is next.
 
 ### 🥽 Built with agents
 
