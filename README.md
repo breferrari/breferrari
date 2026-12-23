@@ -22,6 +22,10 @@ Xcode's three MCP servers (Apple's Xcode MCP, MobileBuildMCP and Sosumi for the 
 
 A package manager for Obsidian vault templates. It tracks which files you touched: untouched files upgrade silently, edited ones get a three-way merge you review, and files you created are never touched. 1.0 shipped in October 2026 with two shards: obsidian-mind and [wiki-mind](https://github.com/breferrari/wiki-mind), a research vault on the LLM-wiki pattern.
 
+**🔭 [lens](https://github.com/breferrari/lens)**
+
+When several agents run at once, one of them is usually stopped, waiting for an answer in a pane I'm not looking at. Lens is a pane for the [Rex](https://www.superlogical.com/rex) terminal that puts those questions at the top and types my answer into the right session. Every action is a button, so I can answer from my phone. There's no model in it, so watching costs no tokens. A prototype for now, in one JavaScript file.
+
 **🖼️ [mindframe](https://github.com/breferrari/mindframe)**
 
 The agent layer for Obsidian vaults that work with Claude Code: hook scripts, a mod and an MCP server, built as a small core that each vault extends without editing it. The core owns what an extension must not get wrong: ordering, the session-start byte budget, and failure isolation. It generalizes the machinery obsidian-mind ships today. In progress: the extension API is being proven inside [wiki-mind](https://github.com/breferrari/wiki-mind) first.
