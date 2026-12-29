@@ -30,6 +30,12 @@ A package manager for Obsidian vault templates. It tracks which files you touche
 
 The agent layer for Obsidian vaults that work with Claude Code: hook scripts, a mod and an MCP server, built as a small core that each vault extends without editing it. The core owns what an extension must not get wrong: ordering, the session-start byte budget, and failure isolation. It generalizes the machinery obsidian-mind ships today. In progress: the extension API is being proven inside [wiki-mind](https://github.com/breferrari/wiki-mind) first.
 
+### 📖 For e-ink readers
+
+**🔀 [inkswitch](https://github.com/breferrari/inkswitch)**
+
+Dual boot for e-ink readers. Trying another firmware usually means flashing back and forth. With inkswitch both stay on the reader, and a boot menu picks one: press Reset, then Power. Firmwares run as they are released, with no special builds, and sleep and wake go straight back to the book without passing the menu. The loader is under 32 KB of C, and a Rust installer makes and checks a full backup before it writes anything. Every command that writes is tested against power cuts on an emulated reader. Made for the Xteink X4 Pro first.
+
 **🖋️ [inkslate](https://github.com/breferrari/inkslate)**
 
 An e-ink reader on the desk that agents can draw on. Any reader running [CrossPoint](https://github.com/crosspoint-reader/crosspoint-reader) becomes a glanceable dock: widgets, generative art, and a feed of what the agents are doing. The reader stays a thin client. A host renders and dithers each frame for that exact panel, and a CLI and an MCP server drive it over Tailscale. The first two phases need no firmware fork: the reader pulls its latest frame when it sleeps, from any Wi-Fi that lets HTTPS out. What turns up along the way goes back [upstream to CrossPoint](https://github.com/crosspoint-reader/crosspoint-reader/pull/4904).
