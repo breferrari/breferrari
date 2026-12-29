@@ -34,7 +34,7 @@ The agent layer for Obsidian vaults that work with Claude Code: hook scripts, a 
 
 **🔀 [inkswitch](https://github.com/breferrari/inkswitch)**
 
-Dual boot for e-ink readers. Trying another firmware usually means flashing back and forth. With inkswitch both stay on the reader, and a boot menu picks one: press Reset, then Power. Firmwares run as they are released, with no special builds, and sleep and wake go straight back to the book without passing the menu. The loader is under 32 KB of C, and a Rust installer makes and checks a full backup before it writes anything. Every command that writes is tested against power cuts on an emulated reader. Made for the Xteink X4 Pro first.
+Dual boot for e-ink readers. Trying another firmware usually means flashing back and forth. With inkswitch both stay on the reader, and a boot menu picks one: press Reset, then Power. Firmwares run as they are released, with no special builds, and sleep and wake go straight back to the book without passing the menu. The loader is under 32 KB of C, and a Rust installer makes and checks a full backup before it writes anything. Every command that writes is tested against power cuts on an emulated reader.
 
 **🖋️ [inkslate](https://github.com/breferrari/inkslate)**
 
