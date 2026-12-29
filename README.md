@@ -38,7 +38,7 @@ Dual boot for e-ink readers. Trying another firmware usually means flashing back
 
 **🖋️ [inkslate](https://github.com/breferrari/inkslate)**
 
-An e-ink reader on the desk that agents can draw on. Any reader running [CrossPoint](https://github.com/crosspoint-reader/crosspoint-reader) becomes a glanceable dock: widgets, generative art, and a feed of what the agents are doing. The reader stays a thin client. A host renders and dithers each frame for that exact panel, and a CLI and an MCP server drive it over Tailscale. The first two phases need no firmware fork: the reader pulls its latest frame when it sleeps, from any Wi-Fi that lets HTTPS out. What turns up along the way goes back [upstream to CrossPoint](https://github.com/crosspoint-reader/crosspoint-reader/pull/4904).
+An e-ink reader on the desk that agents can draw on. Any reader running [CrossPoint](https://github.com/crosspoint-reader/crosspoint-reader) becomes a glanceable dock: widgets, generative art, and a feed of what the agents are doing. The reader stays a thin client. A host renders and dithers each frame for that exact panel, and a CLI and an MCP server drive it over Tailscale. The first two phases need no firmware fork: the reader pulls its latest frame when it sleeps, from any Wi-Fi that lets HTTPS out. Fixes found along the way go [upstream to CrossPoint](https://github.com/crosspoint-reader/crosspoint-reader/pull/4904).
 
 ### 🥽 Built with agents
 
